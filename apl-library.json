@@ -1,0 +1,20 @@
+{
+  "name": "fla_core",
+  "package": "fla-core",
+  "version": "1.0.0",
+  "title": "مكتبة fla_core — مكتبة fla للغة APL للغة APL",
+  "description": "مكتبة fla للغة APL. كلمات عربية للغة APL تلف حزمة fla.",
+  "entry": "fla_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fla-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fla_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fla_core"
+}
