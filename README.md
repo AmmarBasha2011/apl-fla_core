@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة fla_core للغة APL
 
 مكتبة fla للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fla`.
